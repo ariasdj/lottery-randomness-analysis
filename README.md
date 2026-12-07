@@ -50,24 +50,52 @@ We are investigating three primary questions:
 
 ## 4. Results
 
-*TBD in Phase-2 and Phase-3.*
+### Question 1: Hot and cold numbers (`Q1.py`)
+| Game | Drawings | Expected count per number | χ² | df | p-value |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Powerball | 1,423 | 103.1 | 78.87 | 68 | 0.173 |
+| Mega Millions | 937 | 66.9 | 61.69 | 69 | 0.722 |
+
+Most drawn Powerball number was 21 (128 times) and least drawn was 13 (78 times). Most drawn Mega Millions number was 10 (87 times) and least drawn were 45, 51, 65, and 67 (53 times each). Both p-values are above 0.05, so we fail to reject H0.
+
+### Question 2: Average sums (`Q2.py`)
+| Game | Mean sum | Expected sum |
+| :--- | :--- | :--- |
+| Powerball | 176.7 | 175.0 |
+| Mega Millions | 174.4 | 177.5 |
+
+2-sample t-test: t = 1.27, p = 0.204. Since p > 0.05, we fail to reject H0.
+
+### Question 4: Gaps between appearances (`Q4.py`)
+| Game | Mean gap | Expected gap | Fitted p | χ² | p-value |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Powerball | 13.69 | 13.8 | 0.0731 | 9.86 | 0.275 |
+| Mega Millions | 13.83 | 14.0 | 0.0723 | 10.82 | 0.212 |
+
+The gaps fit a geometric distribution in both games, so we fail to reject H0.
 
 
 ## 5. Conclusions
 	
-*TBD in Phase-3.*
+All three questions gave the results we expected in our proposal, the drawings behave like they are random.
+
+* **Question 1:** No numbers are actually "hot" or "cold." Some numbers were drawn more than others, but the chi-square test shows the spread is normal for random drawings (p = 0.173 and 0.722).
+* **Question 2:** There is no real difference in the average sum between the two games (p = 0.204). Having 70 numbers instead of 69 does not change how the drawings behave.
+* **Question 4:** The gaps between appearances follow a geometric distribution (p = 0.275 and 0.212). Each drawing is independent, so a number that hasn't come up in a while is not "due."
+
+**Limitation:** After filtering, Mega Millions only has 937 drawings compared to 1,423 for Powerball. Using more drawings in the future would make the results stronger.
 
 
 ## 6. Action Items
 
 - [X] Phase-0: Form team, select dataset, and submit proposal
 - [X] Phase-1: Define methods, metrics, tools, and create GitHub repository
-- [ ] Download data files and build `data_prep.py` script
-- [ ] Implement and run Q1 analysis (frequency & chi-square test)
-- [ ] Implement and run Q2 analysis (sum distributions & t-test)
-- [ ] Implement and run Q4 analysis (gap tracking & geometric fit)
+- [X] Download data files and build `data_prep.py` script
+- [X] Implement and run Q1 analysis (frequency & chi-square test)
+- [X] Implement and run Q2 analysis (sum distributions & t-test)
+- [X] Implement and run Q4 analysis (gap tracking & geometric fit)
 - [ ] Draft final results, conclusions, and individual reflections (Phase-3)
-- [ ] Record video demo and compile final presentation PDF (Phase-3)
+- [X] Record video demo and compile final presentation PDF (Phase-3)
 
 
 ## 7. References
