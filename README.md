@@ -58,8 +58,8 @@ We are investigating three primary questions:
 
 Most drawn Powerball number was 21 (128 times) and least drawn was 13 (78 times). Most drawn Mega Millions number was 10 (87 times) and least drawn were 45, 51, 65, and 67 (53 times each). Both p-values are above 0.05, so we fail to reject H0.
 
-![Powerball frequency](Powerball_frequency_bar_chart.png)
-![Mega Millions frequency](Mega_Millions_frequency_bar_chart.png)
+![Powerball frequency](Powerball%20frequency%20bar%20chart.png)
+![Mega Millions frequency](Mega%20Millions%20frequency%20bar%20chart.png)
 
 ### Question 2: Average sums (`Q2.py`)
 | Game | Mean sum | Expected sum |
@@ -69,7 +69,7 @@ Most drawn Powerball number was 21 (128 times) and least drawn was 13 (78 times)
 
 2-sample t-test: t = 1.27, p = 0.204. Since p > 0.05, we fail to reject H0.
 
-![Sum histograms](Sum_histograms.png)
+![Sum histograms](Sum%20histograms.png)
 
 ### Question 4: Gaps between appearances (`Q4.py`)
 | Game | Mean gap | Expected gap | Fitted p | χ² | p-value |
@@ -79,8 +79,8 @@ Most drawn Powerball number was 21 (128 times) and least drawn was 13 (78 times)
 
 The gaps fit a geometric distribution in both games, so we fail to reject H0.
 
-![Powerball gaps](Powerball_gaps.png)
-![Mega Millions gaps](Mega_Millions_gaps.png)
+![Powerball gaps](Powerball%20gaps.png)
+![Mega Millions gaps](Mega%20Millions%20gaps.png)
 
 ## 5. Conclusions
 	
