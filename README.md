@@ -92,8 +92,19 @@ All three questions gave the results we expected in our proposal, the drawings b
 
 **Limitation:** After filtering, Mega Millions only has 937 drawings compared to 1,423 for Powerball. Using more drawings in the future would make the results stronger.
 
+## 6. Individual Reflections
 
-## 6. Action Items
+### Dylan Hartman
+
+Overall, the process went well, and I was surprised that even though some numbers like 21 were drawn way more than others, the chi-square test showed it was still just random chance, which taught me that something can look like a pattern without actually being one. All three of our questions showed the drawings are random like we expected, and if I did it again I would start coding earlier. Over the semester I have gotten much more comfortable using Python for things like t-tests, chi-square tests, and fitting distributions. My feedback is that the earlier assignments like RSI prepared us well, but a little more GitHub practice earlier in the semester would have helped.
+
+### Evan Foresman
+Reflection
+
+### Diego Arias
+Reflection
+
+## 7. Action Items
 
 - [X] Phase-0: Form team, select dataset, and submit proposal
 - [X] Phase-1: Define methods, metrics, tools, and create GitHub repository
@@ -105,7 +116,7 @@ All three questions gave the results we expected in our proposal, the drawings b
 - [X] Record video demo and compile final presentation PDF (Phase-3)
 
 
-## 7. References
+## 8. References
 
 ** [1] New York State Gaming Commission, “Lottery Mega Millions winning numbers: Beginning 2002,” Data.gov. [Dataset]. Available: https://catalog.data.gov/dataset/lottery-mega-millions-winning-numbers-beginning-2002. Accessed: Oct. 21, 2026.
 
